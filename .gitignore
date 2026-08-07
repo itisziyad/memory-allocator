@@ -1,0 +1,16 @@
+*~
+*.o
+/build/
+.vscode/
+src/.vscode/
+.idea/
+cmake-build-*/
+*.so
+*.a
+*.d
+*.gcda
+*.gcno
+*.gcov
+vgcore.*
+core
+compile_commands.json
